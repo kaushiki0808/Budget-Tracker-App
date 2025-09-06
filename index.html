@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Budget Tracker App</title>
+<link rel="stylesheet" href="index.css">
+</head>
+<body>
+<div class="Container">
+<h1><u>Budget Tracker</u></h1>
+<div class="input-section">
+    <input type="text" id="title" placeholder="Title">
+    <input type="number" id="amount" placeholder="Amount">
+        <select id="type">
+        <option value="Income">Income</option>
+        <option value="Expense">Expense</option>
+    </select>
+
+    <button id="addBtn">Add Transaction</button>
+    <button id="clearBtn" class="danger">Clear All</button>
+</div>
+
+<div class="total">
+    <div>Total Income: <span id="totalIncome">0</span></div>
+    <div>Total Expense: <span id="totalExpense">0</span></div>
+    <div>Net Balance: <span id="netBalance">0</span></div>
+</div>
+<ul id="transaction-List"></ul>
+</div>
+
+    <script src="index.js"></script>
+</body>
+</html>

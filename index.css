@@ -1,0 +1,98 @@
+/* style.css */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background: lightcyan;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 400px;
+}
+
+.Container {
+  width: 400px;
+  max-width: 700px;
+  background: rgb(119, 185, 185);
+  padding: 10px;
+  border-radius: 5px;
+  box-shadow: 0 4px 10px rgba(6, 2, 2, 0.1);
+  border: 1px solid black;
+}
+
+h1 {
+  text-align: center;
+  margin-bottom: 20px;
+  color:black;
+}
+
+.input-section {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+  margin-bottom: 30px;
+}
+
+input, select, button {
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 3px;
+  font-size: 12px;
+  flex: 1 1 calc(50% - 10px);
+  border: 1px solid black;
+}
+
+button {
+  background: rgba(50, 50, 224, 0.847);
+  color: white;
+  border: none;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  background: darkblue;
+}
+
+button.danger {
+  background:rgb(167, 64, 64);
+}
+
+.total {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 20px;
+  font-size: 16px;
+  font-weight: bold;
+  border: 1px solid black;
+}
+
+ul {
+  list-style:none;
+}
+
+li {
+  display: flex;
+  justify-content: space-between;
+  padding: 10px;
+  margin-bottom: 8px;
+  background: #f9f9f9;
+  border-left: 5px solid;
+  border-radius: 8px;
+}
+
+.delete-btn {
+  border: none;
+  padding: 5px 10px;
+  color: #fff;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+button.danger:hover{
+    background-color: #87251e;
+}
